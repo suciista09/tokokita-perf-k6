@@ -1,0 +1,8 @@
+{
+  "name": "baseline",
+  "note": "health rate/p95 and chat rate/p95/p99 come from the original load.js. health p99 200 is an agreed assumption.",
+  "endpoints": {
+    "health": { "rate": 20, "p95": 100,  "p99": 200 },
+    "chat":   { "rate": 1,  "p95": 5000, "p99": 8000 }
+  }
+}

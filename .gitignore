@@ -1,0 +1,21 @@
+# Test run output (report.html, summary.json, server-stats.csv), recreated by scripts/run.sh
+results/
+
+# Personal Claude Code settings (shared agents in .claude/agents/ stay tracked)
+.claude/settings.local.json
+
+# Secrets and local env
+.env
+.env.*
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# Node / Python leftovers
+node_modules/
+__pycache__/
+*.pyc
+.venv/

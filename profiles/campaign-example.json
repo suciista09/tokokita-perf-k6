@@ -1,0 +1,13 @@
+{
+  "name": "campaign-example",
+  "note": "PLACEHOLDER forecast (health 60/s, chat 10/s). No real business numbers yet. SLOs reuse baseline.",
+  "stepMultiplier": 1.5,
+  "spike": "30s",
+  "hold": "5m",
+  "step": "3m",
+  "rampDown": "30s",
+  "endpoints": {
+    "health": { "rate": 60, "p95": 100,  "p99": 200 },
+    "chat":   { "rate": 10, "p95": 5000, "p99": 8000 }
+  }
+}
